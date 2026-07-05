@@ -5,5 +5,115 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>HTML Form Practicing</title>
     </head>
-    <body></body>
+    <body>
+        <h1 class="form__heading">APPLICATION FORM</h1>
+        <p class="form__desc">
+            Thank you for your interest in working with us. Please check below for available job opportunities that meet your
+            criteria and send your application by filling out the Job Application Form.
+        </p>
+
+        <form action="" method="post">
+            <div class="form__group">
+                <label for="fullname">* Full Name:</label>
+                <input type="text" name="fullname" id="fullname" placeholder="Enter your full name" required />
+            </div>
+
+            <div class="form__group">
+                <label for="email">* Email:</label>
+                <input type="email" name="email" id="email" placeholder="Enter your Email" required />
+            </div>
+
+            <div class="form__group">
+                <label for="age">* Age:</label>
+                <input type="text" name="age" id="age" placeholder="Age" required />
+            </div>
+
+            <div class="form__group">
+                <label for="role">Which option best describes your current role?</label>
+                <select name="role" id="role">
+                    <option value="student">Student</option>
+                    <option value="graduate">Fresh Graduate</option>
+                    <option value="freelancer">Freelancer</option>
+                    <option value="professional">Working Professional</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <div class="form__group" role="radiogroup" aria-labelledby="refs-label">
+                <p id="refs-label" class="refs__label">* Would you like to list references?</p>
+
+                <div class="refs__group">
+                    <div class="refs__item">
+                        <label for="refs-yes">Yes</label>
+                        <input type="radio" name="list-references" id="refs-yes" required />
+                    </div>
+
+                    <div class="refs__item">
+                        <label for="refs-no">No</label>
+                        <input type="radio" name="list-references" id="refs-no" required />
+                    </div>
+                </div>
+            </div>
+
+            <div class="form__group">
+                <label for="position">Which position would you like to apply for?</label>
+                <select name="position" id="position">
+                    <option value="" hidden>Select an option</option>
+                    <option value="frontend">Frontend Developer</option>
+                    <option value="backend">Backend Developer</option>
+                    <option value="fullstack">Fullstack Developer</option>
+                    <option value="uiux">UI/UX Designer</option>
+                    <option value="qa_qc">QA/QC Engineer</option>
+                </select>
+            </div>
+
+            <div class="form__group" role="group" aria-labelledby="lang-label">
+                <p id="lang-label" class="lang__label">Which programming languages do you know?</p>
+
+                <div class="lang__group">
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-java" />
+                        <label for="lang-java">Java</label>
+                    </div>
+
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-py" />
+                        <label for="lang-py">Python</label>
+                    </div>
+
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-js" />
+                        <label for="lang-js">JavaScript</label>
+                    </div>
+
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-cpp" />
+                        <label for="lang-cpp">C++</label>
+                    </div>
+
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-swift" />
+                        <label for="lang-swift">Swift</label>
+                    </div>
+
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-rb" />
+                        <label for="lang-rb">Ruby</label>
+                    </div>
+
+                    <div class="lang__item">
+                        <input type="checkbox" name="languages" id="lang-net" />
+                        <label for="lang-net">.NET</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form__group">
+                <label for="comment">Any Comments?</label>
+                <textarea name="comment" id="comment" placeholder="Enter your comment here..."></textarea>
+            </div>
+
+            <button type="submit">Submit</button>
+        </form>
+    </body>
 </html>
